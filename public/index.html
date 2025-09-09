@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>📚 Book Store</h1>
+    
+    <div>
+        <h2>Add a Book</h2>
+        <input type="text" id="title" placeholder="Title">
+        <input type="text" id="author" placeholder="Author">
+        <input type="text" id="genre" placeholder="Genre">
+        <button onclick="addBook()">Add Book</button>
+    </div>
+
+    <div>
+        <h2>Search Books</h2>
+        <input type="text" id="searchQuery" placeholder="Search by title">
+        <button onclick="searchBooks()">Search</button>
+    </div>
+
+    <h2>Available Books</h2>
+    <ul id="bookList"></ul>
+
+    <script src="script.js"></script>
+</body>
+</html>
